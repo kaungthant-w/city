@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Procedural City Simulation</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Load Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <!-- Load OrbitControls -->
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+</head>
+<body>
+    <div id="loading">မြို့တော် တည်ဆောက်နေပါသည်...</div>
+    <div id="ui-container">
+        <div id="health-container">❤️❤️❤️❤️❤️</div>
+        <div id="weapon-container">လက်နက်: မရှိ</div>
+        <div id="info">ရန်သူသေဆုံး: 0 | 'F' နှိပ်၍ တိုက်ခိုက်ပါ</div>
+    </div>
+
+    <div id="mobile-controls">
+        <div class="directions">
+            <button id="up-btn">↑</button>
+            <button id="left-btn">←</button>
+            <button id="right-btn">→</button>
+            <button id="down-btn">↓</button>
+        </div>
+        <div class="actions">
+            <button id="space-btn">Fly</button>
+            <button id="shift-btn">Des</button>
+            <button id="f-btn">Att</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
